@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operacja Błysk ✦ Profesjonalne Usługi Sprzątające Tychy, Śląsk</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="https://i.ibb.co/xSwcg6Xq/image.jpg" onerror="this.onerror=null; this.href='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%2300c2e0%22/></svg>'">
+  
+  <!-- Google Fonts - Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* COLOR PALETTE VARIABLES */
+    :root {
+      --navy: #0f1f38;
+      --navy-mid: #162a4a;
+      --navy-light: #1e3a5f;
+      --cyan: #00c2e0;
+      --cyan-dark: #0099b8;
+      --blue: #4a9eca;
+      --sky: #e8f4fd;
+      --white: #ffffff;
+      --off-white: #f8fafc;
+      --gray: #8ba8c4;
+      --gray-dark: #445566;
+      --text: #0f1f38;
+      --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* GLOBAL RESETS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      outline: none;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background-color: var(--white);
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--navy);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* BACKGROUND TEXTURES */
+    .bg-dot-white {
+      background-image: radial-gradient(#e0e8f0 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    .bg-dot-navy {
+      background-image: radial-gradient(rgba(0, 194, 224, 0.06) 1.5px, transparent 1.5px);
+      background-size: 28px 28px;
+    }
+
+    /* SECTION CONTAINERS & GRIDS */
+    section {
+      position: relative;
+      padding: 6.5rem 1.5rem;
+      border-bottom: 1px solid #f0f4f8;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* SECTION MARKERS (EPYBROW) */
+    .section-marker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    .section-marker span {
+      font-size: 1rem;
+      color: var(--cyan);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: var(--navy);
+      margin-bottom: 2.5rem;
+    }
+
+    /* DIVIDERS */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 4rem 1.5rem;
+      background: var(--white);
+      border: none;
+    }
+
+    .section-divider.sky-bg {
+      background: var(--sky);
+    }
+
+    .section-divider.navy-bg {
+      background: var(--navy);
+    }
+
+    .divider-line {
+      height: 2px;
+      width: 80px;
+      background: var(--cyan);
+      opacity: 0.35;
+    }
+
+    .divider-spark {
+      font-size: 1.25rem;
+      color: var(--cyan);
+      animation: pulseSparkle 3s ease-in-out infinite;
+    }
+
+    /* BUTTONS STYLE - PRECISE & CLEAN */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.1rem 2.2rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      border-radius: 0px; /* Sharp as requested */
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+      min-height: 48px;
+    }
+
+    .btn-gradient {
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 100%);
+      color: var(--white);
+      border: none;
+      box-shadow: 0 4px 14px rgba(0, 194, 224, 0.25);
+    }
+
+    .btn-gradient:hover {
+      box-shadow: 0 6px 20px rgba(0, 194, 224, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      color: var(--white);
+    }
+
+    .btn-outline-white:hover {
+      border-color: var(--cyan);
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateY(-2px);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-mid);
+      transform: translateY(-2px);
+    }
+
+    /* HEADER & NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 80px;
+      background-color: var(--white);
+      border-bottom: 2px solid var(--cyan);
+      z-index: 1000;
+      transition: box-shadow var(--transition-fast);
+    }
+
+    header.scrolled {
+      box-shadow: 0 2px 20px rgba(0, 194, 224, 0.12);
+    }
+
+    .navbar {
+      height: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .logo-main {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--navy);
+    }
+
+    .logo-accent {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--cyan);
+    }
+
+    .logo-sparkle {
+      color: var(--cyan);
+      font-size: 1.1rem;
+      animation: pulseSparkle 3s ease-in-out infinite;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      color: var(--navy);
+      text-transform: uppercase;
+      position: relative;
+      padding: 0.5rem 0;
+      transition: color var(--transition-fast);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--cyan);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-smooth);
+    }
+
+    .nav-link:hover {
+      color: var(--cyan);
+    }
+
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* BURGER MENU & MOBILE */
+    .burger-btn {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      z-index: 1002;
+      width: 30px;
+      height: 24px;
+      justify-content: center;
+    }
+
+    .burger-bar {
+      width: 100%;
+      height: 2px;
+      background-color: var(--navy);
+      transition: all 0.3s ease;
+    }
+
+    /* Open burger animation */
+    .burger-btn.active .burger-bar:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+    .burger-btn.active .burger-bar:nth-child(2) {
+      opacity: 0;
+    }
+    .burger-btn.active .burger-bar:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .mobile-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: var(--navy);
+      z-index: 1001;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mobile-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mobile-link {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.4s ease;
+    }
+
+    .mobile-overlay.active .mobile-link {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .mobile-link:hover {
+      color: var(--cyan);
+    }
+
+    .mobile-sparkle {
+      color: var(--cyan);
+      font-size: 1.5rem;
+      margin-left: 0.5rem;
+    }
+
+    /* 1. HERO SECTION */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background-color: var(--navy);
+      padding-top: 140px;
+      padding-bottom: 7rem;
+      clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+    }
+
+    /* SQUEEGEE WIPE ABSTRACT BACKGROUND */
+    .hero-sweep-shape {
+      display: block;
+      position: absolute;
+      top: 0;
+      right: -10%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(115deg, rgba(22, 42, 74, 0.45) 0%, rgba(30, 58, 95, 0.15) 100%);
+      transform: skewX(-15deg);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .hero-eyebrow {
+      color: var(--cyan);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      display: block;
+      opacity: 0.95;
+    }
+
+    /* WIPING HEADLINE REVEAL */
+    .hero-h1 {
+      font-size: clamp(2.8rem, 8vw, 6rem);
+      color: var(--white);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-h1 span.wipe {
+      display: block;
+      overflow: hidden;
+      white-space: nowrap;
+      clip-path: inset(0 100% 0 0);
+      animation: horizontalWipe 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-h1 span.wipe:nth-child(2) {
+      color: var(--cyan);
+      animation-delay: 0.25s;
+    }
+
+    .hero-subtext {
+      color: var(--gray);
+      font-size: 1.12rem;
+      line-height: 1.75;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    /* SERVICE CHIPS BELOW CTA */
+    .chips-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .chip-label {
+      font-size: 0.65rem;
+      color: rgba(139, 168, 196, 0.65);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-right: 0.4rem;
+    }
+
+    .chip {
+      background-color: var(--navy-mid);
+      border: 1px solid rgba(0, 194, 224, 0.25);
+      color: var(--cyan);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: all 0.3s;
+    }
+
+    .chip:hover {
+      border-color: var(--cyan);
+      background-color: var(--navy-light);
+      transform: translateY(-1px);
+    }
+
+    /* SCATTERED PULSING SPARKLES */
+    .sparkle-decor {
+      position: absolute;
+      color: var(--cyan);
+      user-select: none;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.4;
+      animation: pulseSparkle 4s ease-in-out infinite;
+    }
+
+    /* SQUEEGEE WIPE SHAPE - BOTTOM TRANSITION */
+    .squeegee-wipe-transition {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 140px;
+      z-index: 2;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 140' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='1' d='M0,120L288,50L576,95L864,25L1152,110L1440,30L1440,140L1152,140L864,140L576,140L288,140L0,140Z'%3E%3C/path%3E%3C/svg%3E");
+      background-size: 100% 100%;
+      pointer-events: none;
+    }
+
+    /* 2. O NAS SECTION */
+    .about-grid {
+      display: block;
+    }
+
+    .about-left {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .about-lead {
+      color: var(--navy-mid);
+      font-size: 1.1rem;
+      line-height: 1.85;
+      margin-bottom: 2rem;
+    }
+
+    /* FEATURE COLUMNS WITH THIN LEFT CYAN BORBER */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .feature-row {
+      border-left: 3px solid var(--cyan);
+      padding-left: 1.25rem;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-row:hover {
+      transform: translateX(4px);
+    }
+
+    .feature-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .feature-title .bullet {
+      color: var(--cyan);
+    }
+
+    .feature-desc {
+      font-size: 0.82rem;
+      color: var(--gray-dark);
+      line-height: 1.6;
+    }
+
+    /* DECORATIVE SOLID NAVY MONOGRAM CARD */
+    .about-right {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .monogram-card {
+      width: 320px;
+      height: 320px;
+      background-color: var(--navy);
+      border-radius: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(3deg);
+      box-shadow: 0 15px 35px rgba(15, 31, 56, 0.15);
+      position: relative;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .monogram-card:hover {
+      transform: rotate(0deg) scale(1.03);
+    }
+
+    .monogram-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 5.5rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .monogram-stars {
+      display: flex;
+      gap: 0.5rem;
+      position: relative;
+      margin-top: 0.5rem;
+      margin-bottom: 0.8rem;
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .monogram-star {
+      color: var(--cyan);
+      font-size: 1.1rem;
+    }
+
+    .monogram-est {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.25em;
+      color: var(--cyan);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* OVERLAPPING BOX ON BOTTOM-LEFT */
+    .overlap-box {
+      position: absolute;
+      bottom: -15px;
+      left: -20px;
+      background: var(--white);
+      border: 1px solid var(--cyan);
+      padding: 0.8rem 1.4rem;
+      box-shadow: 0 8px 24px rgba(0, 194, 224, 0.08);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+      z-index: 5;
+    }
+
+    .overlap-box span {
+      color: var(--cyan);
+    }
+
+    /* 3. USŁUGI SECTION */
+    .services-section {
+      background-color: var(--sky);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-top: 3px solid #e0e8f0;
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      box-shadow: 0 4px 15px rgba(15, 31, 56, 0.02);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      top: -3px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: var(--cyan);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-smooth);
+    }
+
+    .service-card:hover {
+      border-top-color: transparent;
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(0, 194, 224, 0.08);
+    }
+
+    .service-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .service-icon-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      color: var(--white);
+      box-shadow: 0 4px 10px rgba(0, 194, 224, 0.2);
+    }
+
+    .service-card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .service-card-desc {
+      font-size: 0.88rem;
+      color: var(--gray-dark);
+      line-height: 1.65;
+    }
+
+    /* 4. BEFORE/AFTER GALLERY Realizacje */
+    .gallery-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .gallery-intro {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3rem;
+    }
+
+    .gallery-subtitle {
+      font-size: 1rem;
+      color: var(--gray-dark);
+      margin-top: 0.5rem;
+    }
+
+    /* TAB SELECTORS - ROW OF 5 */
+    .gallery-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .gallery-tab {
+      width: 44px;
+      height: 44px;
+      border: 2px solid #e0e8f0;
+      background: var(--white);
+      color: var(--navy);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gallery-tab.active {
+      border-color: var(--cyan);
+      background: var(--cyan);
+      color: var(--white);
+      box-shadow: 0 4px 12px rgba(0, 194, 224, 0.25);
+    }
+
+    .gallery-tab:hover:not(.active) {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* INTERACTIVE SLIDER CONTAINER */
+    .slider-stage {
+      position: relative;
+      width: 100%;
+      height: 480px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(15, 31, 56, 0.12);
+      background-color: #eee;
+      touch-action: none;
+      user-select: none;
+    }
+
+    /* Image layer setup */
+    .slider-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    /* BEFORE is base (left), AFTER is overlay (right) */
+    .slider-img-after {
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      /* Clip overlay on left: clip out left, revealing before image underneath */
+      clip-path: inset(0 0 0 var(--split-pos, 50%));
+    }
+
+    /* BADGES */
+    .slider-badge {
+      position: absolute;
+      top: 1.25rem;
+      padding: 0.35rem 0.85rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .slider-badge-before {
+      left: 1.25rem;
+      background-color: #e11d48; /* Premium Red */
+      box-shadow: 0 4px 10px rgba(225, 29, 72, 0.2);
+    }
+
+    .slider-badge-after {
+      right: 1.25rem;
+      background-color: var(--cyan);
+      box-shadow: 0 4px 10px rgba(0, 194, 224, 0.2);
+    }
+
+    /* DRAGGABLE HANDLE LINE */
+    .slider-handle-line {
+      position: absolute;
+      top: 0;
+      height: 100%;
+      width: 2px;
+      background-color: var(--cyan);
+      left: var(--split-pos, 50%);
+      transform: translateX(-50%);
+      z-index: 3;
+      pointer-events: none;
+      box-shadow: 0 0 12px rgba(0, 194, 224, 0.5);
+    }
+
+    /* DRAG BUTTON */
+    .slider-handle-button {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2.5px solid var(--cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(15, 31, 56, 0.15);
+      cursor: ew-resize;
+      pointer-events: auto;
+      z-index: 3;
+      transition: box-shadow 0.3s;
+    }
+
+    .slider-handle-button:hover,
+    .slider-stage.dragging .slider-handle-button {
+      box-shadow: 0 0 0 6px rgba(0, 194, 224, 0.15), 0 4px 14px rgba(15, 31, 56, 0.15);
+    }
+
+    .slider-arrows {
+      display: flex;
+      gap: 0.5rem;
+      color: var(--cyan);
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .slider-note {
+      text-align: center;
+      margin-top: 1.2rem;
+      font-size: 0.78rem;
+      color: var(--gray-dark);
+      font-style: italic;
+    }
+
+    /* 5. OPINIE SECTION */
+    .reviews-section {
+      background-color: var(--navy);
+      clip-path: polygon(0 5%, 100% 0, 100% 95%, 0 100%);
+      padding: 7.5rem 1.5rem;
+    }
+
+    .review-container {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .review-maker {
+      color: var(--cyan);
+    }
+
+    /* SINGLE FEATURED CARD */
+    .review-card {
+      background-color: var(--navy-mid);
+      border: 1px solid rgba(0, 194, 224, 0.18);
+      padding: 3rem;
+      text-align: left;
+      position: relative;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .stars-row {
+      display: flex;
+      gap: 0.25rem;
+      color: var(--cyan);
+      font-size: 1.35rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .quote-icon {
+      position: absolute;
+      top: 1rem;
+      left: 1.5rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 6rem;
+      color: var(--cyan);
+      opacity: 0.18;
+      line-height: 1;
+      font-weight: 800;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    .review-text {
+      color: var(--white);
+      font-size: clamp(0.95rem, 2vw, 1.12rem);
+      line-height: 1.85;
+      font-style: italic;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      color: var(--cyan);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .reviews-action-wrapper {
+      text-align: center;
+    }
+
+    .reviews-divider-wave {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100px;
+      z-index: 2;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' fill-opacity='1' d='M0,80L1440,30L1440,100L0,100Z'%3E%3C/path%3E%3C/svg%3E");
+      background-size: 100% 100%;
+      pointer-events: none;
+    }
+
+    /* 6. GODZINY I OBSZAR SECTION */
+    .hours-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+
+    .hours-left {
+      max-width: 500px;
+    }
+
+    /* HOURS ELEGANT TABLE */
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hours-row {
+      border-bottom: 1px solid #e8f0f8;
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-row.weekend {
+      background-color: var(--off-white);
+    }
+
+    .hours-row td {
+      padding: 0.85rem 0.5rem;
+    }
+
+    .hours-day {
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.9rem;
+    }
+
+    .hours-time {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      color: var(--cyan);
+      text-align: right;
+      font-size: 0.95rem;
+    }
+
+    .hours-row.weekend .hours-time {
+      font-family: inherit;
+      font-weight: 400;
+      color: var(--gray-dark);
+      font-style: italic;
+    }
+
+    .hours-note {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--gray-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hours-note span {
+      color: var(--cyan);
+    }
+
+    /* SERVING TOWNS GRID */
+    .area-right {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .city-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.8rem;
+      margin-top: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .city-tag {
+      background-color: var(--navy);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      letter-spacing: 0.02em;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .city-tag:hover {
+      background-color: var(--cyan);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 194, 224, 0.2);
+    }
+
+    .area-subtext {
+      font-size: 0.82rem;
+      color: var(--gray-dark);
+      line-height: 1.6;
+    }
+
+    /* 7. KONTAKT SECTION */
+    .contact-section {
+      background-color: var(--sky);
+      border-bottom: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4.5rem;
+      align-items: start;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .phone-giant {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-top: 1rem;
+      line-height: 1;
+      width: fit-content;
+      position: relative;
+    }
+
+    .phone-underline {
+      width: 60px;
+      height: 3px;
+      background-color: var(--cyan);
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--gray-dark);
+    }
+
+    .contact-info-item a:hover {
+      color: var(--cyan);
+      text-decoration: underline;
+    }
+
+    .logo-fb {
+      margin-top: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* BRANDED BLUE MAP */
+    .map-wrapper {
+      position: relative;
+      width: 100%;
+      height: 260px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(15, 31, 56, 0.08);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      /* Custom color filter to match water blue brand */
+      filter: hue-rotate(190deg) saturate(0.6) brightness(1.05);
+    }
+
+    /* CONTACT BOX RIGHT PANEL - SOLID SUMMARY BOX */
+    .contact-box {
+      background-color: var(--navy);
+      padding: 3rem;
+      box-shadow: 0 15px 35px rgba(15, 31, 56, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-box-spark {
+      text-align: center;
+      font-size: 1.8rem;
+      color: var(--cyan);
+      margin-bottom: 0.8rem;
+      animation: pulseSparkle 3s ease-in-out infinite;
+    }
+
+    .contact-box-title {
+      color: var(--white);
+      text-align: center;
+      font-size: 1.45rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-box-body {
+      color: var(--gray);
+      text-align: center;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .sparkle-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .sparkle-list-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      color: var(--white);
+      font-weight: 500;
+      font-size: 0.88rem;
+    }
+
+    .sparkle-list-item span {
+      color: var(--cyan);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-box-cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* 8. FOOTER */
+    footer {
+      background-color: var(--navy);
+      color: var(--white);
+      padding: 5rem 1.5rem 2.5rem;
+      position: relative;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 4rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      border-bottom: 1px solid rgba(139, 168, 196, 0.15);
+      padding-bottom: 3.5rem;
+    }
+
+    .footer-col-1-title {
+      font-size: 1.35rem;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-col-1-title span {
+      color: var(--cyan);
+    }
+
+    .footer-col-1-sub {
+      font-size: 0.82rem;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    .footer-col-2-title, .footer-col-3-title {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-item {
+      font-size: 0.85rem;
+      color: var(--gray);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer-item a:hover {
+      color: var(--cyan);
+    }
+
+    .footer-item span.highlight {
+      color: var(--cyan);
+    }
+
+    .footer-cities {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      color: var(--gray);
+    }
+
+    .footer-city-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .footer-city-item span {
+      color: var(--cyan);
+      font-size: 0.6rem;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      color: rgba(139, 168, 196, 0.45);
+      text-align: center;
+    }
+
+    /* ANIMATIONS & KEYFRAMES */
+
+    /* Pulse star decoration opacity oscillation */
+    @keyframes pulseSparkle {
+      0%, 100% {
+        opacity: 0.25;
+        transform: scale(0.9) rotate(0deg);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.15) rotate(15deg);
+      }
+    }
+
+    /* horizontal wiper reveal */
+    @keyframes horizontalWipe {
+      from {
+        clip-path: inset(0 100% 0 0);
+      }
+      to {
+        clip-path: inset(0 0% 0 0);
+      }
+    }
+
+    /* Fade upwards entry */
+    @keyframes fadeUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* SCROLL REVEAL STYLES (triggered dynamically with pointer events/javascript) */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal-item.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-wipe {
+      display: block;
+      clip-path: inset(0 100% 0 0);
+      transition: clip-path 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal-wipe.revealed {
+      clip-path: inset(0 0 0 0);
+    }
+
+    /* PREFERS REDUCED MOTION SAFEGUARDS */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-delay: 0s !important;
+        animation-duration: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0s !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-item, .reveal-wipe, .hero-h1 span.wipe {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+      }
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (max-width: 1024px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+
+      .about-right {
+        order: -1;
+      }
+
+      .hours-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 4.5rem 1rem;
+      }
+
+      .section-divider {
+        padding: 3rem 1rem;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .burger-btn {
+        display: flex;
+      }
+
+      .hero-section {
+        padding-top: 120px;
+        clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .slider-stage {
+        height: 340px;
+      }
+
+      .gallery-tabs {
+        gap: 0.5rem;
+      }
+
+      .review-card {
+        padding: 2rem;
+      }
+
+      .city-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .city-grid {
+        grid-template-columns: 1fr;
+      }
+      .overlap-box {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        width: fit-content;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dot-white">
+
+  <!-- NAVBAR -->
+  <header id="header">
+    <div class="navbar">
+      <a href="#hero" class="logo">
+        <span class="logo-sparkle">✦</span>
+        <span class="logo-main">OPERACJA</span>
+        <span class="logo-accent">BŁYSK</span>
+      </a>
+      
+      <!-- Desktop Links -->
+      <nav class="nav-links">
+        <a href="#o-nas" class="nav-link">O nas</a>
+        <a href="#uslugi" class="nav-link">Usługi</a>
+        <a href="#realizacje" class="nav-link">Realizacje</a>
+        <a href="#opinie" class="nav-link">Opinie</a>
+        <a href="#godziny-obszar" class="nav-link">Godziny i Obszar</a>
+        <a href="#kontakt" class="nav-link">Kontakt</a>
+      </nav>
+
+      <!-- Hamburger Menu Button -->
+      <button class="burger-btn" id="burgerToggle" aria-label="Wybierz menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-overlay" id="mobileMenu">
+    <a href="#o-nas" class="mobile-link">O nas<span class="mobile-sparkle">✦</span></a>
+    <a href="#uslugi" class="mobile-link">Usługi<span class="mobile-sparkle">✦</span></a>
+    <a href="#realizacje" class="mobile-link">Realizacje<span class="mobile-sparkle">✦</span></a>
+    <a href="#opinie" class="mobile-link">Opinie<span class="mobile-sparkle">✦</span></a>
+    <a href="#godziny-obszar" class="mobile-link">Godziny i Obszar<span class="mobile-sparkle">✦</span></a>
+    <a href="#kontakt" class="mobile-link">Kontakt<span class="mobile-sparkle">✦</span></a>
+  </div>
+
+  <!-- 1. HERO SECTION -->
+  <section class="hero-section bg-dot-navy" id="hero">
+    <!-- Star/sparkle decorations positioned randomly as requested -->
+    <span class="sparkle-decor" style="top: 15%; left: 80%; font-size: 1.4rem; animation-delay: 0s;">✦</span>
+    <span class="sparkle-decor" style="top: 40%; left: 90%; font-size: 0.9rem; animation-delay: 1.2s; opacity: 0.5;">✧</span>
+    <span class="sparkle-decor" style="top: 25%; left: 10%; font-size: 1.2rem; animation-delay: 2.3s;">✦</span>
+    <span class="sparkle-decor" style="top: 70%; left: 85%; font-size: 0.7rem; animation-delay: 0.5s; opacity: 0.3;">✦</span>
+    <span class="sparkle-decor" style="top: 60%; left: 5%; font-size: 1.0rem; animation-delay: 1.7s;">✧</span>
+    <span class="sparkle-decor" style="top: 85%; left: 45%; font-size: 0.8rem; animation-delay: 0.8s; opacity: 0.6;">✦</span>
+    
+    <!-- Squegee clean sweep overlay path -->
+    <div class="hero-sweep-shape"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-eyebrow">TYCHY · KATOWICE · ŚLĄSK · PROFESJONALNE SPRZĄTANIE</span>
+        <h1 class="hero-h1">
+          <span class="wipe">OPERACJA</span>
+          <span class="wipe">BŁYSK ✦</span>
+        </h1>
+        <p class="hero-subtext">Kompleksowe usługi sprzątające — domy, biura, lokale użytkowe. Profesjonalizm i dbałość o każdy detal.</p>
+        
+        <div class="hero-actions">
+          <a href="tel:723805884" class="btn btn-gradient">Zadzwoń: 723 805 884</a>
+          <a href="mailto:operacjablysk@interia.pl" class="btn btn-outline-white">Napisz do nas</a>
+        </div>
+
+        <div class="chips-wrapper">
+          <span class="chip-label">Obszar:</span>
+          <span class="chip">Lędziny</span>
+          <span class="chip">Katowice</span>
+          <span class="chip">Tychy</span>
+          <span class="chip">Bieruń</span>
+          <span class="chip">Chorzów</span>
+          <span class="chip">Mysłowice</span>
+          <span class="chip">Żory</span>
+          <span class="chip">+więcej</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Squeegee wipe bottom border shape -->
+    <div class="squeegee-wipe-transition"></div>
+  </section>
+
+  <!-- 2. O NAS (About) SECTION -->
+  <section id="o-nas">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-marker"><span>✦</span> O FIRMIE</div>
+          <h2 class="section-title reveal-wipe">Czystość to nasza misja. Precyzja — nasza obsesja.</h2>
+          <p class="about-lead reveal-item">Operacja Błysk to doświadczony zespół specjalistów od sprzątania, działający na terenie Tychów i całego Śląska. Dbamy o czystość w domach, biurach i lokalach użytkowych z pełnym profesjonalizmem i dbałością o detale. Każde zlecenie traktujemy jak misję — nie kończymy, dopóki nie jest idealnie.</p>
+          
+          <div class="features-grid">
+            <div class="feature-row reveal-item">
+              <h3 class="feature-title"><span class="bullet">✦</span> Punktualność</h3>
+              <p class="feature-desc">Przychodzimy o umówionej godzinie, zawsze.</p>
+            </div>
+            <div class="feature-row reveal-item">
+              <h3 class="feature-title"><span class="bullet">✦</span> Dokładność</h3>
+              <p class="feature-desc">Każdy kąt, każda półka, każdy detal.</p>
+            </div>
+            <div class="feature-row reveal-item">
+              <h3 class="feature-title"><span class="bullet">✦</span> Własne środki</h3>
+              <p class="feature-desc">Używamy profesjonalnych środków czyszczących.</p>
+            </div>
+            <div class="feature-row reveal-item">
+              <h3 class="feature-title"><span class="bullet">✦</span> Zaufanie</h3>
+              <p class="feature-desc">Ubezpieczeni, sprawdzeni, polecani przez klientów.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="section-divider">
+    <div class="divider-line"></div>
+    <div class="divider-spark">✦</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- 3. USŁUGI (Services) SECTION -->
+  <section id="uslugi" class="services-section">
+    <div class="container">
+      <div class="section-marker"><span>✦</span> USŁUGI</div>
+      <h2 class="section-title reveal-wipe">Co sprzątamy</h2>
+      
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">🏠</div>
+          <h3 class="service-card-title">Domy i mieszkania</h3>
+          <p class="service-card-desc">Regularne i jednorazowe sprzątanie prywatnych przestrzeni dostosowane do Twoich potrzeb.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">🏢</div>
+          <h3 class="service-card-title">Biura i firmy</h3>
+          <p class="service-card-desc">Czyste i uporządkowane miejsce pracy to zadowolony i w pełni produktywny zespół.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">🏪</div>
+          <h3 class="service-card-title">Lokale użytkowe</h3>
+          <p class="service-card-desc">Sklepy, restauracje, gabinety kosmetyczne i lekarskie — zawsze nienagannie czyste i pod kontrolą.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">🧹</div>
+          <h3 class="service-card-title">Sprzątanie po remoncie</h3>
+          <p class="service-card-desc">Usuwamy uporczywy pył, kurz, resztki farb i brud powstały po wszelkich pracach budowlanych.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">✨</div>
+          <h3 class="service-card-title">Mycie okien</h3>
+          <p class="service-card-desc">Krystalicznie czyste szyby bez najmniejszych smug oraz idealnie czyste ramy i parapety.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="service-card reveal-item">
+          <div class="service-icon-circle">🛋️</div>
+          <h3 class="service-card-title">Pranie tapicerki</h3>
+          <p class="service-card-desc">Kanapy, fotele, materace oraz dywany — fachowe czyszczenie, świeży zapach i powrót do nowości.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="section-divider sky-bg">
+    <div class="divider-line"></div>
+    <div class="divider-spark">✦</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- 4. PRZED I PO (Before/After Gallery) -->
+  <section id="realizacje">
+    <div class="container">
+      <div class="gallery-intro">
+        <div class="section-marker"><span>✦</span> REALIZACJE</div>
+        <h2 class="section-title reveal-wipe" style="margin-bottom:0.5rem;">Efekty naszej pracy</h2>
+        <p class="gallery-subtitle">Przeciągnij suwak — sam oceń różnicę.</p>
+      </div>
+
+      <div class="gallery-wrapper">
+        <!-- Thumbnail Selector Button Row -->
+        <div class="gallery-tabs">
+          <button class="gallery-tab active" data-index="1" aria-label="Porównanie 1">1</button>
+          <button class="gallery-tab" data-index="2" aria-label="Porównanie 2">2</button>
+          <button class="gallery-tab" data-index="3" aria-label="Porównanie 3">3</button>
+          <button class="gallery-tab" data-index="4" aria-label="Porównanie 4">4</button>
+          <button class="gallery-tab" data-index="5" aria-label="Porównanie 5">5</button>
+        </div>
+
+        <!-- Centerpiece interactive slider stage -->
+        <div class="slider-stage reveal-item" id="sliderStage">
+          <!-- Labels -->
+          <div class="slider-badge slider-badge-before">PRZED</div>
+          <div class="slider-badge slider-badge-after">PO</div>
+          
+          <!-- Image layers -->
+          <img src="https://i.ibb.co/3ygf0YMF/722204508-122189597954874890-5980111860042860449-n.jpg" alt="Stan przed sprzątaniem" class="slider-img" id="imgBefore" loading="lazy">
+          <img src="https://i.ibb.co/Q3GS9cdT/725640727-122189873708874890-2646282663027656700-n.jpg" alt="Stan po sprzątaniu" class="slider-img slider-img-after" id="imgAfter" loading="lazy">
+          
+          <!-- Custom Draggable Handle bar -->
+          <div class="slider-handle-line" id="sliderLine"></div>
+          <button class="slider-handle-button" id="sliderHandle" aria-label="Wyrównaj podział obrazu">
+            <span class="slider-arrows">◀ ▶</span>
+          </button>
+        </div>
+        
+        <p class="slider-note">Zdjęcia z naszych realizacji — bez filtrów i obróbki.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="section-divider">
+    <div class="divider-line"></div>
+    <div class="divider-spark">✦</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- 5. OPINIE (Reviews) SECTION -->
+  <section id="opinie" class="reviews-section bg-dot-navy">
+    <div class="container review-container">
+      <div class="section-marker"><span>✦</span> OPINIE KLIENTÓW</div>
+      <h2 class="section-title reveal-wipe" style="color: var(--white);">Co mówią nasi klienci</h2>
+      
+      <div class="review-card reveal-item">
+        <!-- Giant Quote element -->
+        <span class="quote-icon">“</span>
+        
+        <div class="stars-row">★★★★★</div>
+        <p class="review-text">
+          "Chciałabym serdecznie polecić usługi tej firmy sprzątającej. Współpraca przebiegła bardzo profesjonalnie i sprawnie. Pracownicy są punktualni, dokładni i uprzejmi. Sprzątanie zostało wykonane na najwyższym poziomie, z dbałością o każdy szczegół. Pomieszczenia są czyste, pachnące i odświeżone. To firma godna zaufania, która naprawdę zna się na swojej pracy. Z pewnością skorzystam z ich usług ponownie!"
+        </p>
+        <span class="review-author">— Opinia z Facebooka ✦</span>
+      </div>
+
+      <div class="reviews-action-wrapper reveal-item">
+        <a href="https://www.facebook.com/profile.php?id=61576246707650&sk=reviews" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white">Zobacz więcej opinii →</a>
+      </div>
+    </div>
+    
+    <!-- Waves Bottom Shape transition -->
+    <div class="reviews-divider-wave"></div>
+  </section>
+
+  <!-- 6. GODZINY I OBSZAR (Hours + Area) SECTION -->
+  <section id="godziny-obszar">
+    <div class="container">
+      <div class="hours-grid">
+        
+        <!-- Hours -->
+        <div class="hours-left reveal-item">
+          <div class="section-marker"><span>✦</span> GODZINY PRACY</div>
+          <h2 class="section-title reveal-wipe" style="margin-bottom: 1.5rem;">Kiedy jesteśmy dostępni</h2>
+          
+          <table class="hours-table">
+            <tr class="hours-row">
+              <td class="hours-day">Poniedziałek</td>
+              <td class="hours-time">07:00–16:00</td>
+            </tr>
+            <tr class="hours-row">
+              <td class="hours-day">Wtorek</td>
+              <td class="hours-time">07:00–16:00</td>
+            </tr>
+            <tr class="hours-row">
+              <td class="hours-day">Środa</td>
+              <td class="hours-time">07:00–16:00</td>
+            </tr>
+            <tr class="hours-row">
+              <td class="hours-day">Czwartek</td>
+              <td class="hours-time">07:00–16:00</td>
+            </tr>
+            <tr class="hours-row">
+              <td class="hours-day">Piątek</td>
+              <td class="hours-time">07:00–16:00</td>
+            </tr>
+            <tr class="hours-row weekend">
+              <td class="hours-day">Sobota</td>
+              <td class="hours-time">ZAMKNIĘTE</td>
+            </tr>
+            <tr class="hours-row weekend">
+              <td class="hours-day">Niedziela</td>
+              <td class="hours-time">ZAMKNIĘTE</td>
+            </tr>
+          </table>
+          
+          <div class="hours-note">
+            <span>✦</span> Pn–Pt: 07:00–16:00 | Weekend: zamknięte
+          </div>
+        </div>
+
+        <!-- Serviced Area -->
+        <div class="area-right reveal-item">
+          <div class="section-marker"><span>✦</span> OBSZAR DZIAŁANIA</div>
+          <h2 class="section-title reveal-wipe" style="margin-bottom: 0.5rem;">Obsługiwane miasta</h2>
+          <p class="area-subtext" style="color: var(--gray-dark);">Sprzątamy profesjonalnie na terenie regionu śląskiego. Główne obsługiwane miasta:</p>
+          
+          <div class="city-grid">
+            <div class="city-tag">Lędziny</div>
+            <div class="city-tag">Katowice</div>
+            <div class="city-tag">Goczałkowice Zdrój</div>
+            <div class="city-tag">Bieruń</div>
+            <div class="city-tag">Czechowice-Dziedzice</div>
+            <div class="city-tag">Chorzów</div>
+            <div class="city-tag">Tychy</div>
+            <div class="city-tag">Mikołów</div>
+            <div class="city-tag">Mysłowice</div>
+            <div class="city-tag">Żory</div>
+          </div>
+          
+          <p class="area-subtext">oraz okoliczne mniejsze miejscowości — zadzwoń, a bez problemu ustalimy szczegóły i dogodny termin dojazdu!</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="section-divider">
+    <div class="divider-line"></div>
+    <div class="divider-spark">✦</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- 7. KONTAKT (Contact) SECTION -->
+  <section id="kontakt" class="contact-section">
+    <div class="container">
+      <div class="section-marker"><span>✦</span> KONTAKT</div>
+      <h2 class="section-title reveal-wipe" style="margin-bottom:0.5rem;">Skontaktuj się z nami</h2>
+      <p class="gallery-subtitle" style="margin-bottom: 4rem;">Wycena bezpłatna — odpowiemy najszybciej jak to możliwe.</p>
+
+      <div class="contact-grid">
+        
+        <!-- Contact details + Map left -->
+        <div class="contact-details reveal-item">
+          <div>
+            <span class="area-subtext" style="font-weight:600; text-transform:uppercase; letter-spacing:0.1em; color:var(--gray-dark);">Telefon kontaktowy</span>
+            <a href="tel:723805884" class="phone-giant">723 805 884</a>
+            <div class="phone-underline"></div>
+          </div>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <strong>Email:</strong> <a href="mailto:operacjablysk@interia.pl">operacjablysk@interia.pl</a>
+            </div>
+            <div class="contact-info-item">
+              <strong>Adres:</strong> <span>Żwakowska 19/42, Tychy 43-100</span>
+            </div>
+          </div>
+
+          <div class="logo-fb">
+            <a href="https://www.facebook.com/profile.php?id=61576246707650" target="_blank" rel="noopener noreferrer" class="btn btn-navy" style="display:inline-flex; gap:0.5rem; justify-content:center; align-items:center;">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+              </svg>
+              Operacja Błysk na Facebooku
+            </a>
+          </div>
+        </div>
+
+        <!-- Solid contact summary card right -->
+        <div class="contact-box reveal-item">
+          <div class="contact-box-spark">✦</div>
+          <h3 class="contact-box-title">Napisz lub zadzwoń</h3>
+          <p class="contact-box-body">Podaj adres, rodzaj sprzątania i preferowany termin — wrócimy z wyceną błyskawicznie.</p>
+          
+          <div class="sparkle-list">
+            <div class="sparkle-list-item">
+              <span>✦</span> Bezpłatna indywidualna wycena
+            </div>
+            <div class="sparkle-list-item">
+              <span>✦</span> Elastyczne i dopasowane terminy
+            </div>
+            <div class="sparkle-list-item">
+              <span>✦</span> Najwyższej jakości własny sprzęt i środki
+            </div>
+            <div class="sparkle-list-item">
+              <span>✦</span> W pełni ubezpieczeni i zaufani specjaliści
+            </div>
+          </div>
+
+          <a href="tel:723805884" class="btn btn-gradient contact-box-cta">Zadzwoń teraz: 723 805 884</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      
+      <!-- Footer details -->
+      <div>
+        <h4 class="footer-col-1-title">OPERACJA<span>BŁYSK ✦</span></h4>
+        <p class="footer-col-1-sub">Kompleksowe Profesjonalne Usługi Sprzątające w Tychach oraz na terenie całego województwa śląskiego.</p>
+      </div>
+
+      <!-- Center links and details -->
+      <div>
+        <div class="footer-col-2-title">KONTAKT</div>
+        <div class="footer-links">
+          <div class="footer-item">
+            <span>ul. Żwakowska 19/42, Tychy</span>
+          </div>
+          <div class="footer-item">
+            <strong>Tel: </strong><a href="tel:723805884" class="highlight">723 805 884</a>
+          </div>
+          <div class="footer-item">
+            <strong>Email: </strong><a href="mailto:operacjablysk@interia.pl">operacjablysk@interia.pl</a>
+          </div>
+          <div class="footer-item">
+            <a href="https://www.facebook.com/profile.php?id=61576246707650" target="_blank" rel="noopener合理 noreferrer">Obserwuj nas na Facebooku</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cities -->
+      <div>
+        <div class="footer-col-3-title">OBSZAR DZIAŁANIA</div>
+        <div class="footer-cities">
+          <div class="footer-city-item"><span>✦</span> Lędziny</div>
+          <div class="footer-city-item"><span>✦</span> Katowice</div>
+          <div class="footer-city-item"><span>✦</span> Goczałkowice</div>
+          <div class="footer-city-item"><span>✦</span> Bieruń</div>
+          <div class="footer-city-item"><span>✦</span> Czechowice</div>
+          <div class="footer-city-item"><span>✦</span> Chorzów</div>
+          <div class="footer-city-item"><span>✦</span> Tychy</div>
+          <div class="footer-city-item"><span>✦</span> Mikołów</div>
+          <div class="footer-city-item"><span>✦</span> Mysłowice</div>
+          <div class="footer-city-item"><span>✦</span> Żory</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>© 2026 Operacja Błysk — Usługi Sprzątające | Tychy, Śląsk. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <script>
+    // NAVBAR BACKGROUND CHANGE ON SCROLL
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // MOBILE NAVIGATION OVERLAY TOGGLE
+    const burgerToggle = document.getElementById('burgerToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function toggleMenu() {
+      burgerToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+      document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+    }
+
+    burgerToggle.addEventListener('click', toggleMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        burgerToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // BEFORE/AFTER IMAGES DATA STORAGE (HIGH QUALITY DIRECT PATHS - EXACT MATCHING)
+    const imagesData = {
+      1: {
+        before: "https://i.ibb.co/3ygf0YMF/722204508-122189597954874890-5980111860042860449-n.jpg",
+        after: "https://i.ibb.co/Q3GS9cdT/725640727-122189873708874890-2646282663027656700-n.jpg"
+      },
+      2: {
+        before: "https://i.ibb.co/QjYbvwpM/723883334-122189597900874890-4971031252546116565-n.jpg",
+        after: "https://i.ibb.co/CKhBDRPn/726814347-122189873834874890-5216425231323106668-n.jpg"
+      },
+      3: {
+        before: "https://i.ibb.co/sd3mmSrD/724424676-122189597858874890-3663347013804032019-n.jpg",
+        after: "https://i.ibb.co/q3gF2mYt/725605506-122189873762874890-8550802254935534331-n.jpg"
+      },
+      4: {
+        before: "https://i.ibb.co/fVBrCSBh/724795023-122189597816874890-5828899619051513333-n.jpg",
+        after: "https://i.ibb.co/m51GZWg2/726759791-122189873660874890-7303724754712444483-n.jpg"
+      },
+      5: {
+        before: "https://i.ibb.co/2Y6ff5Sk/723746090-122189597774874890-4037760821359100935-n.jpg",
+        after: "https://i.ibb.co/93qH3XFD/726783007-122189873612874890-1588584736778418376-n.jpg"
+      }
+    };
+
+    // TAB SELECTION EVENT HANDLER
+    const tabs = document.querySelectorAll('.gallery-tab');
+    const imgBefore = document.getElementById('imgBefore');
+    const imgAfter = document.getElementById('imgAfter');
+    const sliderStage = document.getElementById('sliderStage');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        // Toggle Active styles on tab buttons
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // Swap images inside slider smoothly
+        const index = tab.getAttribute('data-index');
+        const data = imagesData[index];
+        if (data) {
+          imgBefore.src = data.before;
+          imgAfter.src = data.after;
+          // Reset slider split position to comfortable mid-point (50%)
+          sliderStage.style.setProperty('--split-pos', '50%');
+        }
+      });
+    });
+
+    // INTERACTIVE POINTER SENSITIVE BEFORE/AFTER DRAG SLIDER
+    let isDragging = false;
+
+    function handleMove(clientX) {
+      const rect = sliderStage.getBoundingClientRect();
+      const relativeX = clientX - rect.left;
+      const percentage = Math.max(0, Math.min(100, (relativeX / rect.width) * 100));
+      sliderStage.style.setProperty('--split-pos', `${percentage}%`);
+    }
+
+    // Capture standard pointer events supporting both mouse and touch elegantly 
+    sliderStage.addEventListener('pointerdown', (e) => {
+      isDragging = true;
+      sliderStage.classList.add('dragging');
+      sliderStage.setPointerCapture(e.pointerId);
+      handleMove(e.clientX);
+    });
+
+    sliderStage.addEventListener('pointermove', (e) => {
+      if (!isDragging) return;
+      handleMove(e.clientX);
+    });
+
+    sliderStage.addEventListener('pointerup', (e) => {
+      isDragging = false;
+      sliderStage.classList.remove('dragging');
+      sliderStage.releasePointerCapture(e.pointerId);
+    });
+
+    sliderStage.addEventListener('pointercancel', (e) => {
+      isDragging = false;
+      sliderStage.classList.remove('dragging');
+    });
+
+    // SCROLL REVEAL TRIGGERS USING INTERSECTION OBSERVER
+    const revealItems = document.querySelectorAll('.reveal-item');
+    const revealWipes = document.querySelectorAll('.reveal-wipe');
+
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.12
+    };
+
+    const revealCallback = (entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    };
+
+    const revealObserver = new IntersectionObserver(revealCallback, observerOptions);
+
+    revealItems.forEach(item => revealObserver.observe(item));
+    revealWipes.forEach(item => revealObserver.observe(item));
+  </script>
+</body>
+</html>

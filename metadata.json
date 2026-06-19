@@ -1,0 +1,6 @@
+{
+  "name": "Operacja Błysk",
+  "description": "Profesjonalne usługi sprzątające — Tychy, Katowice, Śląsk. Kompleksowe sprzątanie domów, biur, lokali użytkowych i mycie okien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
